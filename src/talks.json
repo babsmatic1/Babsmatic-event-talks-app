@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": ["Jane Doe"],
+    "categories": ["JavaScript", "Web Development"],
+    "duration": 60,
+    "description": "A deep dive into the trends and future of modern JavaScript frameworks."
+  },
+  {
+    "title": "State Management in Large Scale Applications",
+    "speakers": ["John Smith"],
+    "categories": ["State Management", "Architecture"],
+    "duration": 60,
+    "description": "Exploring different state management patterns for complex web applications."
+  },
+  {
+    "title": "Building Accessible Web Components",
+    "speakers": ["Emily White"],
+    "categories": ["Accessibility", "Web Components"],
+    "duration": 60,
+    "description": "Learn how to build inclusive and accessible web components for everyone."
+  },
+  {
+    "title": "The Power of Serverless",
+    "speakers": ["Michael Green", "Laura Black"],
+    "categories": ["Serverless", "Cloud"],
+    "duration": 60,
+    "description": "An introduction to serverless architecture and its benefits."
+  },
+  {
+    "title": "Mastering CSS Grid and Flexbox",
+    "speakers": ["Chris Blue"],
+    "categories": ["CSS", "Web Design"],
+    "duration": 60,
+    "description": "A comprehensive guide to creating complex layouts with CSS Grid and Flexbox."
+  },
+  {
+    "title": "Introduction to WebAssembly",
+    "speakers": ["Sarah Brown"],
+    "categories": ["WebAssembly", "Performance"],
+    "duration": 60,
+    "description": "Discover how WebAssembly is changing the landscape of web development."
+  }
+]

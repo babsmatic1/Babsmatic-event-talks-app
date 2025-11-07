@@ -1,0 +1,82 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #0056b3;
+}
+
+#search-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#search {
+  width: 50%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.schedule-item {
+  display: flex;
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.time {
+  width: 150px;
+  font-weight: bold;
+  color: #0056b3;
+}
+
+.talk-details {
+  flex-grow: 1;
+}
+
+.talk-details h3 {
+  margin-top: 0;
+}
+
+.speakers {
+  font-style: italic;
+  color: #555;
+}
+
+.categories {
+  margin-top: 10px;
+}
+
+.category {
+  display: inline-block;
+  background: #007bff;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 0.8em;
+  margin-right: 5px;
+}
+
+.break {
+  color: #888;
+  font-style: italic;
+}
